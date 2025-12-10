@@ -1,0 +1,35 @@
+C:\Users\justi\Documentos\Universidad Semestre A\Grafica\Algoritmos\Algoritmos\bin\Debug\Algoritmos.exe.config
+C:\Users\justi\Documentos\Universidad Semestre A\Grafica\Algoritmos\Algoritmos\bin\Debug\Algoritmos.exe
+C:\Users\justi\Documentos\Universidad Semestre A\Grafica\Algoritmos\Algoritmos\bin\Debug\Algoritmos.pdb
+C:\Users\justi\Documentos\Universidad Semestre A\Grafica\Algoritmos\Algoritmos\obj\Debug\Algoritmos.csproj.AssemblyReference.cache
+C:\Users\justi\Documentos\Universidad Semestre A\Grafica\Algoritmos\Algoritmos\obj\Debug\Algoritmos.frmLinea.resources
+C:\Users\justi\Documentos\Universidad Semestre A\Grafica\Algoritmos\Algoritmos\obj\Debug\Algoritmos.Properties.Resources.resources
+C:\Users\justi\Documentos\Universidad Semestre A\Grafica\Algoritmos\Algoritmos\obj\Debug\Algoritmos.csproj.GenerateResource.cache
+C:\Users\justi\Documentos\Universidad Semestre A\Grafica\Algoritmos\Algoritmos\obj\Debug\Algoritmos.csproj.CoreCompileInputs.cache
+C:\Users\justi\Documentos\Universidad Semestre A\Grafica\Algoritmos\Algoritmos\obj\Debug\Algoritmos.exe
+C:\Users\justi\Documentos\Universidad Semestre A\Grafica\Algoritmos\Algoritmos\obj\Debug\Algoritmos.pdb
+C:\Users\justi\Documentos\Universidad Semestre A\Grafica\Algoritmos\Algoritmos\obj\Debug\Algoritmos.exe.config
+C:\Users\justi\Documentos\Universidad Semestre A\Grafica\Algoritmos\Algoritmos\obj\Debug\Algoritmos.frmBresenham.resources
+C:\Users\justi\Documentos\Universidad Semestre A\Grafica\Algoritmos\Algoritmos\obj\Debug\Algoritmos.frmPuntoMedio.resources
+C:\Users\justi\Documentos\Universidad Semestre A\Grafica\Algoritmos\Algoritmos\obj\Debug\Algoritmos.frmCirculo.resources
+C:\Users\justi\Documentos\Universidad Semestre A\Grafica\Algoritmos\Algoritmos\obj\Debug\Algoritmos.Menu.resources
+C:\Users\justi\Documentos\Universidad Semestre A\Grafica\Algoritmos\Algoritmos\obj\Debug\Algoritmos.frmPaint.resources
+C:\Users\justi\Documentos\Universidad Semestre A\Grafica\Algoritmos\Algoritmos\obj\Debug\Algoritmos.Curvas.frmElipse.resources
+C:\Users\justi\Documentos\Universidad Semestre A\Grafica\Algoritmos\Algoritmos\obj\Debug\Algoritmos.Curvas.frmBezier.resources
+C:\Users\Justin\Documents\Universidad Semestre A\Grafica\Segundo Parcial\Algoritmos\Algoritmos\bin\Debug\Algoritmos.exe.config
+C:\Users\Justin\Documents\Universidad Semestre A\Grafica\Segundo Parcial\Algoritmos\Algoritmos\bin\Debug\Algoritmos.exe
+C:\Users\Justin\Documents\Universidad Semestre A\Grafica\Segundo Parcial\Algoritmos\Algoritmos\bin\Debug\Algoritmos.pdb
+C:\Users\Justin\Documents\Universidad Semestre A\Grafica\Segundo Parcial\Algoritmos\Algoritmos\obj\Debug\Algoritmos.csproj.AssemblyReference.cache
+C:\Users\Justin\Documents\Universidad Semestre A\Grafica\Segundo Parcial\Algoritmos\Algoritmos\obj\Debug\Algoritmos.Curvas.frmBezier.resources
+C:\Users\Justin\Documents\Universidad Semestre A\Grafica\Segundo Parcial\Algoritmos\Algoritmos\obj\Debug\Algoritmos.Curvas.frmElipse.resources
+C:\Users\Justin\Documents\Universidad Semestre A\Grafica\Segundo Parcial\Algoritmos\Algoritmos\obj\Debug\Algoritmos.frmPaint.resources
+C:\Users\Justin\Documents\Universidad Semestre A\Grafica\Segundo Parcial\Algoritmos\Algoritmos\obj\Debug\Algoritmos.Menu.resources
+C:\Users\Justin\Documents\Universidad Semestre A\Grafica\Segundo Parcial\Algoritmos\Algoritmos\obj\Debug\Algoritmos.frmBresenham.resources
+C:\Users\Justin\Documents\Universidad Semestre A\Grafica\Segundo Parcial\Algoritmos\Algoritmos\obj\Debug\Algoritmos.frmCirculo.resources
+C:\Users\Justin\Documents\Universidad Semestre A\Grafica\Segundo Parcial\Algoritmos\Algoritmos\obj\Debug\Algoritmos.frmLinea.resources
+C:\Users\Justin\Documents\Universidad Semestre A\Grafica\Segundo Parcial\Algoritmos\Algoritmos\obj\Debug\Algoritmos.frmPuntoMedio.resources
+C:\Users\Justin\Documents\Universidad Semestre A\Grafica\Segundo Parcial\Algoritmos\Algoritmos\obj\Debug\Algoritmos.Properties.Resources.resources
+C:\Users\Justin\Documents\Universidad Semestre A\Grafica\Segundo Parcial\Algoritmos\Algoritmos\obj\Debug\Algoritmos.csproj.GenerateResource.cache
+C:\Users\Justin\Documents\Universidad Semestre A\Grafica\Segundo Parcial\Algoritmos\Algoritmos\obj\Debug\Algoritmos.csproj.CoreCompileInputs.cache
+C:\Users\Justin\Documents\Universidad Semestre A\Grafica\Segundo Parcial\Algoritmos\Algoritmos\obj\Debug\Algoritmos.exe
+C:\Users\Justin\Documents\Universidad Semestre A\Grafica\Segundo Parcial\Algoritmos\Algoritmos\obj\Debug\Algoritmos.pdb

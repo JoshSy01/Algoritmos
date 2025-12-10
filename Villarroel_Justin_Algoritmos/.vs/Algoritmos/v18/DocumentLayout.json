@@ -1,0 +1,123 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Justin\\Documents\\Universidad Semestre A\\Grafica\\Segundo Parcial\\Algoritmos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C05BFB3F-1819-4FB3-B73B-25F8CA218B1F}|Algoritmos\\Algoritmos.csproj|c:\\users\\justin\\documents\\universidad semestre a\\grafica\\segundo parcial\\algoritmos\\algoritmos\\paints\\frmpaint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C05BFB3F-1819-4FB3-B73B-25F8CA218B1F}|Algoritmos\\Algoritmos.csproj|solutionrelative:algoritmos\\paints\\frmpaint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C05BFB3F-1819-4FB3-B73B-25F8CA218B1F}|Algoritmos\\Algoritmos.csproj|c:\\users\\justin\\documents\\universidad semestre a\\grafica\\segundo parcial\\algoritmos\\algoritmos\\paints\\frmpaint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C05BFB3F-1819-4FB3-B73B-25F8CA218B1F}|Algoritmos\\Algoritmos.csproj|solutionrelative:algoritmos\\paints\\frmpaint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C05BFB3F-1819-4FB3-B73B-25F8CA218B1F}|Algoritmos\\Algoritmos.csproj|c:\\users\\justin\\documents\\universidad semestre a\\grafica\\segundo parcial\\algoritmos\\algoritmos\\lineas\\frmpuntomedio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C05BFB3F-1819-4FB3-B73B-25F8CA218B1F}|Algoritmos\\Algoritmos.csproj|solutionrelative:algoritmos\\lineas\\frmpuntomedio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C05BFB3F-1819-4FB3-B73B-25F8CA218B1F}|Algoritmos\\Algoritmos.csproj|c:\\users\\justin\\documents\\universidad semestre a\\grafica\\segundo parcial\\algoritmos\\algoritmos\\lineas\\frmpuntomedio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C05BFB3F-1819-4FB3-B73B-25F8CA218B1F}|Algoritmos\\Algoritmos.csproj|solutionrelative:algoritmos\\lineas\\frmpuntomedio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C05BFB3F-1819-4FB3-B73B-25F8CA218B1F}|Algoritmos\\Algoritmos.csproj|c:\\users\\justin\\documents\\universidad semestre a\\grafica\\segundo parcial\\algoritmos\\algoritmos\\lineas\\frmlinea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C05BFB3F-1819-4FB3-B73B-25F8CA218B1F}|Algoritmos\\Algoritmos.csproj|solutionrelative:algoritmos\\lineas\\frmlinea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C05BFB3F-1819-4FB3-B73B-25F8CA218B1F}|Algoritmos\\Algoritmos.csproj|c:\\users\\justin\\documents\\universidad semestre a\\grafica\\segundo parcial\\algoritmos\\algoritmos\\lineas\\frmlinea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C05BFB3F-1819-4FB3-B73B-25F8CA218B1F}|Algoritmos\\Algoritmos.csproj|solutionrelative:algoritmos\\lineas\\frmlinea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 274,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmPaint.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Justin\\Documents\\Universidad Semestre A\\Grafica\\Segundo Parcial\\Algoritmos\\Algoritmos\\Paints\\frmPaint.cs",
+              "RelativeDocumentMoniker": "Algoritmos\\Paints\\frmPaint.cs",
+              "ToolTip": "C:\\Users\\Justin\\Documents\\Universidad Semestre A\\Grafica\\Segundo Parcial\\Algoritmos\\Algoritmos\\Paints\\frmPaint.cs [Design]",
+              "RelativeToolTip": "Algoritmos\\Paints\\frmPaint.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T22:29:48.054Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmPaint.cs",
+              "DocumentMoniker": "C:\\Users\\Justin\\Documents\\Universidad Semestre A\\Grafica\\Segundo Parcial\\Algoritmos\\Algoritmos\\Paints\\frmPaint.cs",
+              "RelativeDocumentMoniker": "Algoritmos\\Paints\\frmPaint.cs",
+              "ToolTip": "C:\\Users\\Justin\\Documents\\Universidad Semestre A\\Grafica\\Segundo Parcial\\Algoritmos\\Algoritmos\\Paints\\frmPaint.cs",
+              "RelativeToolTip": "Algoritmos\\Paints\\frmPaint.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAA7wBMAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T22:31:53.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmPuntoMedio.cs",
+              "DocumentMoniker": "C:\\Users\\Justin\\Documents\\Universidad Semestre A\\Grafica\\Segundo Parcial\\Algoritmos\\Algoritmos\\Lineas\\frmPuntoMedio.cs",
+              "RelativeDocumentMoniker": "Algoritmos\\Lineas\\frmPuntoMedio.cs",
+              "ToolTip": "C:\\Users\\Justin\\Documents\\Universidad Semestre A\\Grafica\\Segundo Parcial\\Algoritmos\\Algoritmos\\Lineas\\frmPuntoMedio.cs",
+              "RelativeToolTip": "Algoritmos\\Lineas\\frmPuntoMedio.cs",
+              "ViewState": "AgIAALsAAAAAAAAAAIAwwMoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T22:29:40.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmPuntoMedio.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Justin\\Documents\\Universidad Semestre A\\Grafica\\Segundo Parcial\\Algoritmos\\Algoritmos\\Lineas\\frmPuntoMedio.cs",
+              "RelativeDocumentMoniker": "Algoritmos\\Lineas\\frmPuntoMedio.cs",
+              "ToolTip": "C:\\Users\\Justin\\Documents\\Universidad Semestre A\\Grafica\\Segundo Parcial\\Algoritmos\\Algoritmos\\Lineas\\frmPuntoMedio.cs [Design]",
+              "RelativeToolTip": "Algoritmos\\Lineas\\frmPuntoMedio.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T22:29:39.33Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmLinea.cs",
+              "DocumentMoniker": "C:\\Users\\Justin\\Documents\\Universidad Semestre A\\Grafica\\Segundo Parcial\\Algoritmos\\Algoritmos\\Lineas\\frmLinea.cs",
+              "RelativeDocumentMoniker": "Algoritmos\\Lineas\\frmLinea.cs",
+              "ToolTip": "C:\\Users\\Justin\\Documents\\Universidad Semestre A\\Grafica\\Segundo Parcial\\Algoritmos\\Algoritmos\\Lineas\\frmLinea.cs",
+              "RelativeToolTip": "Algoritmos\\Lineas\\frmLinea.cs",
+              "ViewState": "AgIAAM8AAAAAAAAAAIAwwN4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T22:29:32.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmLinea.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Justin\\Documents\\Universidad Semestre A\\Grafica\\Segundo Parcial\\Algoritmos\\Algoritmos\\Lineas\\frmLinea.cs",
+              "RelativeDocumentMoniker": "Algoritmos\\Lineas\\frmLinea.cs",
+              "ToolTip": "C:\\Users\\Justin\\Documents\\Universidad Semestre A\\Grafica\\Segundo Parcial\\Algoritmos\\Algoritmos\\Lineas\\frmLinea.cs [Design]",
+              "RelativeToolTip": "Algoritmos\\Lineas\\frmLinea.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T22:29:30.439Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
